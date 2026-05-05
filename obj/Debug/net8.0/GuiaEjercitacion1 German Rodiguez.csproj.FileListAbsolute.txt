@@ -1,0 +1,14 @@
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\bin\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.exe
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\bin\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.deps.json
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\bin\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.runtimeconfig.json
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\bin\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.dll
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\bin\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.pdb
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.AssemblyInfo.cs
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.dll
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\refint\GuiaEjercitacion1 German Rodiguez.dll
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.pdb
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\GuiaEjercitacion1 German Rodiguez.genruntimeconfig.cache
+C:\Users\Usuario\Documents\POO\GuiaEjercitacion1 German Rodiguez\GuiaEjercitacion1 German Rodiguez\obj\Debug\net8.0\ref\GuiaEjercitacion1 German Rodiguez.dll
